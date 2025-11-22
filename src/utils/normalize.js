@@ -1,0 +1,1 @@
+export function makeUpdate(obj){return obj;}

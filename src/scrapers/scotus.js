@@ -1,0 +1,1 @@
+export async function scrapeSCOTUS(){ return []; }
